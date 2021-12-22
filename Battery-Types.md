@@ -15,6 +15,6 @@
 ### LiFePo4
 
 ## Laptop Battery Types
-### Lithium-Ion Battery
+### Lithium-ion
 ### Nicad or Nickel Cadmium Batteries
 ### Nimh or Nickel Metal Hydrite Batteries
