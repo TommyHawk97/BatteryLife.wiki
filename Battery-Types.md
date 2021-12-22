@@ -9,4 +9,4 @@
   </thead>
  </table>
 
-## Li-Ion
+## [Li-Ion](https://github.com/TommyHawk97/BatteryLife/wiki/Li-Ion)
