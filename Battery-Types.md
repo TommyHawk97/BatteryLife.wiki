@@ -1,2 +1,3 @@
 # Battery Types
 
+[Home](https://github.com/TommyHawk97/BatteryLife/wiki) | [Battery Types](https://github.com/TommyHawk97/BatteryLife/wiki/Battery-Types) |
