@@ -12,3 +12,4 @@
 ## Electric Bike Battery Types
 ### Lithium-ion
 ### Lead (Gel) Batteries
+### LiFePo4
