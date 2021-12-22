@@ -1,3 +1,3 @@
 # Welcome to the BatteryLife wiki!
 
-**Home** | 
+[Home](https://github.com/TommyHawk97/BatteryLife/wiki) | 
