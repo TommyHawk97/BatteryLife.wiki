@@ -10,5 +10,5 @@
  </table>
 
 ## Electric Bike Battery Types
-### ## Lithium-ion
+### Lithium-ion
 ### Lead (Gel) Batteries
