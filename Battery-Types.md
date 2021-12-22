@@ -9,4 +9,4 @@
   </thead>
  </table>
 
-## Li-Ion
+## Lithium-ion
