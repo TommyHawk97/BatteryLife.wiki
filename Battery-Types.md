@@ -17,6 +17,7 @@
 In these family of batteries, lithium ions move from the negative electrode to the positive electrode when its discharging, so they would have to go through the four components in a lithium-ion cell: anode, cathode, separator and the nonaqueous electrolyte. Then make the journey back when it's charging. These batteries use an intercalated lithium compound as their material not metallic lithium. These batteries have a low self-discharge rate, high open circuit voltage, long life, high-power density, no memory effect and a slow loss of charge when not being used. But, one thing to note is lithium has high reactivity, which means there are limitations to the safety of building batteries.
 
 **Assembly**
+
 [Build a DIY ebike battery from 18650 cells](https://www.youtube.com/watch?v=TY7FwffZ5vc)
 
 
