@@ -11,6 +11,9 @@
 
 ## Electric Bike Battery Types
 ### Lithium-ion
+
+****Overview
+
 In these batteries, lithium ions move from the negative electrode to the positive electrode when its discharging, then back when it's charging. These batteries use an intercalated lithium compound as their material not metallic lithium.
 ### Lead (Gel) Batteries
 ### LiFePo4
