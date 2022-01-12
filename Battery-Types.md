@@ -36,6 +36,10 @@ Lithium chargers won't charge a battery if its voltage is below a low limit, Li-
 
 Most of the lithium-ion battery chargers can't revive cells that have been deeply discharged.
 
+_**Can they explode?**_
+
+A charged battery has a more unstable chemical state which can make it explode easier, An uncharged battery can still burn or explode since Lithium is a highly reactive element, it will oxidize immediately when it comes into contact with air and it will react explosively when in contact with water.
+
 ### Lead (Gel) Batteries
 ### LiFePo4
 
