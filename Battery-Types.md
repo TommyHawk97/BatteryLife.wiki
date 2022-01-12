@@ -51,3 +51,7 @@ A category of the lithium family with a composition that uses no cobalt oxide an
 ### Lithium-ion
 ### Nicad or Nickel Cadmium Batteries
 ### Nimh or Nickel Metal Hydrite Batteries
+
+## References
+
+## [How To Test Ebike Li-Ion Battery With Multimeter](https://bikehike.org/how-to-test-ebike-li-ion-battery-with-multimeter/#Can_you_test_lithium_batteries_with_multimeter)
