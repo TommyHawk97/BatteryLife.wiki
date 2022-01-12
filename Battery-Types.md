@@ -20,6 +20,14 @@ In these family of batteries, lithium ions move from the negative electrode to t
 
 [Build a DIY ebike battery from 18650 cells](https://www.youtube.com/watch?v=TY7FwffZ5vc)
 
+**Testing**
+
+The way to test these batteries is using a multimeter. Firstly, you would set the meter to DC (direct current), then you would place the two meter leads on both electrodes of the battery cell, top and bottom. This will show you the voltage of the cell.
+
+How to tell if the battery is bad
+***
+You can tell when the battery won't take charge anymore, if you can see it swell a bit and if the battery heats up quickly.
+
 
 ### Lead (Gel) Batteries
 ### LiFePo4
