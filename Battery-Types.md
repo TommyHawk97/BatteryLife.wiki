@@ -24,7 +24,9 @@ In these family of batteries, lithium ions move from the negative electrode to t
 ### Lead (Gel) Batteries
 ### LiFePo4
 
-A category of the lithium family with a composition that uses no cobalt oxide.
+**Overview**
+
+A category of the lithium family with a composition that uses no cobalt oxide and have the benefits of increased power output, faster charging, longer lifetime and reduced weight. this battery won't explode in the typical wrong conditions, making them safer than others. 
 
 ## Laptop Battery Types
 ### Lithium-ion
