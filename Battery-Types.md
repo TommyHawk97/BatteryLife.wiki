@@ -26,7 +26,7 @@ In these family of batteries, lithium ions move from the negative electrode to t
 
 **Overview**
 
-A category of the lithium family with a composition that uses no cobalt oxide and have the benefits of increased power output, faster charging, longer lifetime and reduced weight. this battery won't explode in the typical wrong conditions, making them safer than others. 
+A category of the lithium family with a composition that uses no cobalt oxide and have the benefits of increased power output, faster charging, longer lifetime and reduced weight. this battery won't explode in the typical wrong conditions, making them safer than others. These batteries stop the worry of cobolt entering the environment through wrong disposal.
 
 ## Laptop Battery Types
 ### Lithium-ion
