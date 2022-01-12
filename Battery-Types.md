@@ -24,15 +24,15 @@ In these family of batteries, lithium ions move from the negative electrode to t
 
 The way to test these batteries is by using a multimeter. Firstly, you would set the meter to DC (direct current), then you would place the two meter leads on both electrodes of the battery cell, top and bottom. This will show you the voltage of the cell.
 
-_How to tell if the battery is bad_
+**_How to tell if the battery is bad_**
 
 You can tell when the battery won't take charge anymore, if you can see it swell a bit and if the battery heats up quickly.
 
-_Why the battery is not charging_
+**_Why the battery is not charging_**
 
 Lithium chargers won't charge a battery if its voltage is below a low limit, Li-ion cells don't recover if their voltage is below a certain level, so those cells are dead. The pack can't be served and trying to recharge them with most of the chargers is impossible. 
 
-_Can you revive a lithium-ion battery?_
+**_Can you revive a lithium-ion battery?_**
 
 Most of the lithium-ion battery chargers can't revive cells that have been deeply discharged.
 
