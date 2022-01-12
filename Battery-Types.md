@@ -32,6 +32,9 @@ _Why the battery is not charging_
 
 Lithium chargers won't charge a battery if its voltage is below a low limit, Li-ion cells don't recover if their voltage is below a certain level, so those cells are dead. The pack can't be served and trying to recharge them with most of the chargers is impossible. 
 
+_Can you revive a lithium-ion battery?_
+
+Most of the lithium-ion battery chargers can't revive cells that have been deeply discharged.
 
 ### Lead (Gel) Batteries
 ### LiFePo4
