@@ -1,4 +1,4 @@
-# Battery Types
+
 
 <table role="table">
   <thead>
@@ -12,8 +12,8 @@
   </thead>
  </table>
 
-## Electric Bike Battery Types
-### Lithium-ion
+# Electric Bike Battery Types
+## Lithium-ion
 
 **Overview**
 
@@ -43,14 +43,14 @@ _**Can they explode?**_
 
 A charged battery has a more unstable chemical state which can make it explode easier, an uncharged battery can still burn or explode since Lithium is a highly reactive element, it will oxidize immediately when it comes into contact with air and it will react explosively when in contact with water.
 
-### Lead (Gel) Batteries
-### LiFePo4
+## Lead (Gel) Batteries
+## LiFePo4
 
 **Overview**
 
 A category of the lithium family with a composition that uses no cobalt oxide and have the benefits of increased power output, faster charging, longer lifetime and reduced weight. this battery won't explode in the typical wrong conditions, making them safer than others. These batteries stop the worry of cobolt entering the environment through wrong disposal.
 
 
-## References
+# References
 
 ## [How To Test Ebike Li-Ion Battery With Multimeter](https://bikehike.org/how-to-test-ebike-li-ion-battery-with-multimeter/#Can_you_test_lithium_batteries_with_multimeter)
