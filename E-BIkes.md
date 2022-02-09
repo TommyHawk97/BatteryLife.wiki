@@ -9,6 +9,9 @@
     </tr>
   </thead>
  </table>
+
 ## Lithium-ion
+
 ## Lead (Gel) Batteries
+
 ## LiFePo4
