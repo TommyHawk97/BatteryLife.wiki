@@ -61,7 +61,7 @@ A category of the lithium family with a composition that uses no cobalt oxide an
 * Lithium Magnanese
 * Lithium-Ion Polymer
 
-## Electric Scooters
+## Electric Scooters Battery Types
 * Lithium-ion – Li-ion
 * Lithium Polymer – LiPo
 * Lithium iron phosphate battery – LFP
