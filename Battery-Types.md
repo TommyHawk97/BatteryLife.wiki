@@ -62,7 +62,11 @@ A category of the lithium family with a composition that uses no cobalt oxide an
 * Lithium-Ion Polymer
 
 ## Electric Scooters
-
+* Lithium-ion – Li-ion
+* Lithium Polymer – LiPo
+* Lithium iron phosphate battery – LFP
+* Nickel Metal Hydride Battery – NiMH
+* Sealed Lead Acid Battery – SLA
 
 
 
