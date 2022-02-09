@@ -50,30 +50,6 @@ A charged battery has a more unstable chemical state which can make it explode e
 
 A category of the lithium family with a composition that uses no cobalt oxide and have the benefits of increased power output, faster charging, longer lifetime and reduced weight. this battery won't explode in the typical wrong conditions, making them safer than others. These batteries stop the worry of cobolt entering the environment through wrong disposal.
 
-## Laptop Battery Types
-* Lithium-ion
-* Nicad or Nickel Cadmium Batteries
-* Nimh or Nickel Metal Hydrite Batteries
-
-## E-Bike Battery Types
-* Lithium-Ion
-* Nickel-Cadmium
-* Lithium Cobalt Batteries for Bike
-* Lead-Acid
-* Nickel-Metal-Hydride
-* Lithium Magnanese
-* Lithium-Ion Polymer
-
-## Electric Scooters Battery Types
-* Lithium-ion – Li-ion
-* Lithium Polymer – LiPo
-* Lithium iron phosphate battery – LFP
-* Nickel Metal Hydride Battery – NiMH
-* Sealed Lead Acid Battery – SLA
-
-
-
-
 
 ## References
 
