@@ -1,4 +1,4 @@
-# E-Bikes
+
 
 <table role="table">
   <thead>
@@ -12,8 +12,8 @@
   </thead>
  </table>
 
-## Lithium-ion
+# Lithium-ion
 
-## Lead (Gel) Batteries
+# Lead (Gel) Batteries
 
-## LiFePo4
+# LiFePo4
