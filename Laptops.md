@@ -11,8 +11,8 @@
   </thead>
  </table>
 
-## # Lithium-ion
+## Lithium-ion
 
-## # Nicad or Nickel Cadmium Batteries
+## Nicad or Nickel Cadmium Batteries
 
-## # Nimh or Nickel Metal Hydrite Batteries
+## Nimh or Nickel Metal Hydrite Batteries
