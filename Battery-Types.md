@@ -53,7 +53,8 @@ A category of the lithium family with a composition that uses no cobalt oxide an
 # Ni-Cd
 
 ## Overview
-On these batteries, nickel oxides are for the positive electrode, cadmium oxide and cadmium metal is for the negative side. Substrates and collectors of electrodes will use metallic nickel in either sintered form or foam electrode. There is a legal ban of cadmium since it is toxic, this led to Ni-Cd batteries not being used in a lot of applications except for applications that need special performances that can't be done with other battery systems such as high power performance at low temperature or long service life in high temperature.
+On these batteries, nickel oxides are for the positive electrode, cadmium oxide and cadmium metal is for the negative side. Substrates and collectors of electrodes will use metallic nickel in either sintered form or foam electrode , and there is a third element used as electrolyte which is usually potassium Hydroxide (KOH). There is a legal ban of cadmium since it is toxic, this led to Ni-Cd batteries not being used in a lot of applications except for applications that need special performances that can't be done with other battery systems such as high power performance at low temperature or long service life in high temperature. Also cadmium is behind the "memory effect" which makes the battery lose its charge faster as it gets older, this is caused by the formation of Cadmium crystals inside the battery which are difficult to dissolve.
+
 
 
 
