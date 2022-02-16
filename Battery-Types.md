@@ -52,10 +52,6 @@ A category of the lithium family with a composition that uses no cobalt oxide an
 
 # Ni-Cd
 
-## Top Side
-
-![Ni-Cad Top Side](https://github.com/TommyHawk97/BatteryLife/blob/main/Ni-Cd/Top.jpg)
-
 ## Overview
 On these batteries, nickel oxides are for the positive electrode, cadmium oxide and cadmium metal is for the negative side. 
 
