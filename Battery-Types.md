@@ -46,9 +46,15 @@ A charged battery has a more unstable chemical state which can make it explode e
 # Lead (Gel) Batteries
 # LiFePo4
 
-**Overview**
+## Overview
 
 A category of the lithium family with a composition that uses no cobalt oxide and have the benefits of increased power output, faster charging, longer lifetime and reduced weight. this battery won't explode in the typical wrong conditions, making them safer than others. These batteries stop the worry of cobolt entering the environment through wrong disposal.
+
+# Ni-Cd
+
+## Overview
+On these batteries, nickel oxides are for the positive electrode, cadmium oxide and cadmium metal is for the negative side. 
+
 
 
 # References
