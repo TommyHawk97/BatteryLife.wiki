@@ -52,6 +52,8 @@ A category of the lithium family with a composition that uses no cobalt oxide an
 
 # Ni-Cd
 
+
+
 ## Overview
 On these batteries, nickel oxides are for the positive electrode, cadmium oxide and cadmium metal is for the negative side. 
 
