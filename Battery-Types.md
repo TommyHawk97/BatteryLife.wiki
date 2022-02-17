@@ -61,3 +61,5 @@ On these batteries, nickel oxides are for the positive electrode, cadmium oxide 
 # References
 
 ## [How To Test Ebike Li-Ion Battery With Multimeter](https://bikehike.org/how-to-test-ebike-li-ion-battery-with-multimeter/#Can_you_test_lithium_batteries_with_multimeter)
+
+[The Truth About NiCd Batteries](https://hardwaresecrets.com/the-truth-about-nicd-batteries/)
