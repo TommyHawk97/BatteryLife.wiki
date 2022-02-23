@@ -43,6 +43,12 @@ Most of the lithium-ion battery chargers can't revive cells that have been deepl
 
 A charged battery has a more unstable chemical state which can make it explode easier, an uncharged battery can still burn or explode since Lithium is a highly reactive element, it will oxidize immediately when it comes into contact with air and it will react explosively when in contact with water.
 
+# Lithium Polymer – LiPo
+
+## Overview
+
+This battery uses a positive and a negative electrode along with a gel-like electrolyte or a solid porous chemical. These batteries have a less chance of leaking electrolytes which can cause thermal run away compared to Li-Ion. So they are a bit safer but, not completely immune to problems like being stressed, overheated or punctured. One disadvantage is the life cycle is shorter and the batteries store less energy than Li-ion and they also use protection circuits to keep voltages in safe limits.
+
 # Lead (Gel) Batteries
 
 ## Overview
