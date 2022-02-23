@@ -44,6 +44,13 @@ Most of the lithium-ion battery chargers can't revive cells that have been deepl
 A charged battery has a more unstable chemical state which can make it explode easier, an uncharged battery can still burn or explode since Lithium is a highly reactive element, it will oxidize immediately when it comes into contact with air and it will react explosively when in contact with water.
 
 # Lead (Gel) Batteries
+
+## Overview
+
+A lead acid battery that is valve regulated. Can also be used in places that doesn't have ventilation since they produce very little fumes.
+
+How this battery works is with having a quantity of an electrolyte and sulphuric acid combined with silica fumes. The result of this chemical reaction is an immobile gel like mass which is why we give these batteries their name. These batteries are maintenance free since they use one-way open valves that let the internal gasses recombine into water, so we don't have to top up on distilled water or check the water level. 
+
 # LiFePo4
 
 ## Overview
