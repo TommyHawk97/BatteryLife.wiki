@@ -25,7 +25,68 @@ Has high specific energy that makes it a popular choice for mobile phones, lapto
 
 **Figure 1: Li-cobalt structure**
 
+![](https://github.com/TommyHawk97/BatteryLife/blob/main/Lithium%20Family%20Figures/Figure%201.jpg)
 
+Like other cobalt-blended Li-ion, Li-cobalt has a graphite anode that limits the cycle life by a changing solid electrolyte interface (SEI), thickening on the anode and the lithium plating while fast charging and charging at low temperature. Newer systems include nickel, manganese and/or aluminium to improve loading capabilities, cost and longevity.
+
+This shouldn’t be charged and discharged at a current higher than its C-rating. For example, a 18650 cell with 2,400mAh can only be charged or discharged at 2,400mA. Forcing a fast charge or giving a load higher than 2,400mA can cause overheating and undue stress. It is recommended by the manufacturer that if you want an optimal fast charge, you will need a C-rate of 0.8C or about 2,000mA. The mandatory battery protection circuit limits the charge and discharge rate to 1C for the energy cell.
+Figure 2 shows the performance of Li-cobalt in terms of specific energy or capacity that relates to runtime; specific power or the ability to give high current; safety; performance at high and low temperatures; life span reflecting cycle life and longevity; and cost.
+
+**Figure 2: Snapshot of an average Li-cobalt battery**
+
+![](https://github.com/TommyHawk97/BatteryLife/blob/main/Lithium%20Family%20Figures/Figure%202.jpg)
+
+**Summary Table**
+
+![](https://github.com/TommyHawk97/BatteryLife/blob/main/Lithium%20Family%20Figures/Lithium%20Cobalt%20Oxide%20Summary%20Table.png)
+
+### Lithium Manganese Oxide (LiMn2O4) – LMO
+
+This Li-ion forms a three-dimensional spinel structure that improves ion flow on the electrode, which results in lower internal resistance and improved current handling. Another advantage of spinel is high thermal stability and enhanced safety, but the cycle and calendar life are limited.
+ 
+Low internal cell resistance enables fast charging and high-current discharging. In an 18650 package, Li-manganese can be discharged at currents of 20-30A with moderate heat buildup. You can also give one-second load pulses of up to 50A. A continuous high load at this current would cause heat buildup and the cell cannot exceed 80°C (176°F). This type is used for power tools, medical instruments, hybrid and electric vehicles.
+
+Figure 4 shows the formation of a three-dimensional crystalline framework on the cathode of a Li-manganese battery. This spinel structure, which is usually composed of diamond shapes connected into a lattice, appears after initial formation.
+
+**Figure 4: Li-manganese structure**
+
+![](https://github.com/TommyHawk97/BatteryLife/blob/main/Lithium%20Family%20Figures/Figure%204.png)
+
+Li-manganese has a capacity that is roughly one-third lower than Li-cobalt. Design flexibility allows engineers to maximize the battery for either optimal longevity (life span), maximum load current (specific power) or high capacity (specific energy). For example, the long-life version in the 18650 cell has a moderate capacity of only 1,100mAh; the high-capacity version is 1,500mAh.
+
+Figure 5 shows the web of a typical Li-manganese battery. This type is not common anymore, they are only used for special applications.
+
+**Figure 5: Snapshot of a pure Li-manganese battery**
+
+![](https://github.com/TommyHawk97/BatteryLife/blob/main/Lithium%20Family%20Figures/Figure%205.png)
+
+Most of these batteries blend with lithium nickel manganese cobalt oxide (NMC) to improve the specific energy and prolong the life span. The LMO is chosen for most electric vehicles, it is about 30 percent of the battery, and it gives the high current boost on acceleration; the NMC part gives the long driving range.
+
+Li-ion research goes towards combining Li-manganese with cobalt, nickel manganese and/or aluminium as active cathode material. In some architecture, a small amount of silicon is added to the anode. This gives a 25 percent capacity boost; however, the gain is commonly connected with a shorter cycle life as silicon grows and shrinks with charge and discharge, causing mechanical stress. 
+
+These three metals, as well as the silicon enhancement can enhance the specific energy (capacity), specific power (load capability) or longevity.
+
+**Summary Table**
+
+![](https://github.com/TommyHawk97/BatteryLife/blob/main/Lithium%20Family%20Figures/Lithium%20Manganese%20Oxide%20Summary%20Table.png)
+
+### Lithium Nickel Manganese Cobalt Oxide (LiNiMnCoO2) — NMC
+
+Here we have a cathode combination of nickel-manganese-cobalt(NMC). These systems can be served as energy cells or power cells. Like a NMC in an 18650 cell for moderate load condition has a capacity of about 2,800mAh and can deliver 4A to 5A; NMC in the same cell optimized for specific power has a capacity of only about 2,000mAh but delivers a continuous discharge current of 20A. A silicon-based anode will go to 4,000mAh and higher but at reduced loading capability and shorter cycle life. Silicon added to graphite has the drawback that the anode grows and shrinks with charge and discharge, making the cell unstable.
+
+The secret of NMC lies in combining nickel and manganese. Nickel has high specific energy but poor stability; manganese has a benefit of forming a spinel structure to achieve low internal resistance but gives a low specific energy. Combining the metals enhances each other strengths.
+
+NMC is for used for power tools, e-bikes and other electric powertrains. The cathode combination is usually one-third nickel, one-third manganese and one-third cobalt (1-1-1). Another combination is NCM with 5 parts nickel, 3 part cobalt and 2 parts manganese (5-3-2). You could also have combinations using various amounts of cathode materials. Nickel based systems have higher energy density, lower cost, and longer cycle life than the cobalt-based cells but they have a slightly lower voltage.
+ 
+New electrolytes and additives enable charging to 4.4V/cell and higher to boost capacity. Figure 7 shows the characteristics of the NMC.
+
+**Figure 7**
+
+![](https://github.com/TommyHawk97/BatteryLife/blob/main/Lithium%20Family%20Figures/Figure%207.png)
+
+**Summary Table**
+
+![](https://github.com/TommyHawk97/BatteryLife/blob/main/Lithium%20Family%20Figures/Lithium%20Nickel%20Manganese%20Cobalt%20Oxide%20Summary%20Table.png)
 
 ## Assembly
 
