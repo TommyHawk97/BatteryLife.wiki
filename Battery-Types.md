@@ -19,6 +19,14 @@
 
 In these family of batteries, lithium ions move from the negative electrode to the positive electrode when its discharging, so they would have to go through the four components in a lithium-ion cell: anode, cathode, separator and the nonaqueous electrolyte. Then make the journey back when it's charging. These batteries use an intercalated lithium compound as their material not metallic lithium. These batteries have a low self-discharge rate, high open circuit voltage, long life, high-power density, no memory effect and a slow loss of charge when not being used. But, one thing to note is lithium has high reactivity, which means there are limitations to the safety of building batteries.
 
+### Lithium Cobalt Oxide (LiCoO2) – LCO
+
+Has high specific energy that makes it a popular choice for mobile phones, laptops and digital cameras. The battery is made up of cobalt oxide cathode which has a layered structure and a graphite carbon anode. During discharge the lithium ions go from the anode to the cathode and during charge it is the opposite direction. Downside is the short life span, limited load capabilities and low thermal stability.
+
+**Figure 1: Li-cobalt structure**
+
+
+
 ## Assembly
 
 [Build a DIY ebike battery from 18650 cells](https://www.youtube.com/watch?v=TY7FwffZ5vc)
