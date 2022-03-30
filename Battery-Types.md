@@ -88,6 +88,12 @@ New electrolytes and additives enable charging to 4.4V/cell and higher to boost 
 
 ![](https://github.com/TommyHawk97/BatteryLife/blob/main/Lithium%20Family%20Figures/Lithium%20Nickel%20Manganese%20Cobalt%20Oxide%20Summary%20Table.png)
 
+### Lithium Iron Phosphate (LiFePO4) — LFP
+
+Phosphate was discovered as cathode material for rechargeable lithium batteries in 1996. This kind gives good electrochemical performance with low resistance. Made possible with nano-scale phosphate cathode material. The benefits are high current rating and long cycle life, besides good thermal stability, enhanced safety and tolerance if abused.
+
+
+
 ## Assembly
 
 [Build a DIY ebike battery from 18650 cells](https://www.youtube.com/watch?v=TY7FwffZ5vc)
