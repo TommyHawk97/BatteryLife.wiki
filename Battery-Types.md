@@ -40,6 +40,8 @@ Figure 2 shows the performance of Li-cobalt in terms of specific energy or capac
 
 ![](https://github.com/TommyHawk97/BatteryLife/blob/main/Lithium%20Family%20Figures/Lithium%20Cobalt%20Oxide%20Summary%20Table.png)
 
+**C-Rate**
+
 ### Lithium Manganese Oxide (LiMn2O4) – LMO
 
 This Li-ion forms a three-dimensional spinel structure that improves ion flow on the electrode, which results in lower internal resistance and improved current handling. Another advantage of spinel is high thermal stability and enhanced safety, but the cycle and calendar life are limited.
