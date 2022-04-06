@@ -100,6 +100,10 @@ Phosphate was discovered as cathode material for rechargeable lithium batteries 
 
 [Build a DIY ebike battery from 18650 cells](https://www.youtube.com/watch?v=TY7FwffZ5vc)
 
+## Charging
+
+When charging the cells, each cell should be at the same voltage. This will extend the range of the pack and the life expectancy as well.
+
 ## Testing
 
 The way to test these batteries is by using a multimeter. Firstly, you would set the meter to DC (direct current), then you would place the two meter leads on both electrodes of the battery cell, top and bottom. This will show you the voltage of the cell.
