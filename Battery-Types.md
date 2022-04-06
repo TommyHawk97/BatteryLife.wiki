@@ -102,7 +102,17 @@ Phosphate was discovered as cathode material for rechargeable lithium batteries 
 
 ## Charging
 
+### Balance Charging the pack
+
 When charging the cells, each cell should be at the same voltage. This will extend the range of the pack and the life expectancy as well.
+
+### High Voltage Limit
+
+Make sure that the charger's maximum voltage is the same as the max voltage of the cells.
+
+### Low Voltage Limit
+
+Also has a low voltage limit that you need to avoid in order to maximize the life and the cells and the range as well.
 
 ## Testing
 
