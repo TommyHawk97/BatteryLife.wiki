@@ -138,7 +138,7 @@ Most of the lithium-ion battery chargers can't revive cells that have been deepl
 
 A charged battery has a more unstable chemical state which can make it explode easier, an uncharged battery can still burn or explode since Lithium is a highly reactive element, it will oxidize immediately when it comes into contact with air and it will react explosively when in contact with water.
 
-### Storage of Lithium Battery Packs
+## Storage of Lithium Battery Packs
 
 Don't store these batteries fully charged or discharged but, about halfway. Suggest you charge to 80% and leave them as that. If you're gonna store them for a long time, keep them charged at about 50% and put them in a fire-safe place. If you are choosing between storing your batteries full or empty, always choose full because this will stop them from going to a level where they can't be safely charged. The BMS will shut down and you could ruin these batteries if they go below the low voltage cut off. The BMS (battery management system) stops your batteries from overcharging or discharging and keeps a check on the safety and the health of your pack.
 
