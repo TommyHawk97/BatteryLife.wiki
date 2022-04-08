@@ -118,6 +118,10 @@ Also has a low voltage limit that you need to avoid in order to maximize the lif
 
 The way to test these batteries is by using a multimeter. Firstly, you would set the meter to DC (direct current), then you would place the two meter leads on both electrodes of the battery cell, top and bottom. This will show you the voltage of the cell.
 
+### Temperature
+
+Don't let lithium batteries get hot, warm is fine just don't let them get too hot. You can easily test this with your finger. 
+
 ### How to tell if the battery is bad
 
 You can tell when the battery won't take charge anymore, if you can see it swell a bit and if the battery heats up quickly.
