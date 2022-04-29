@@ -8,7 +8,7 @@
       <th><a href="https://github.com/TommyHawk97/BatteryLife/wiki/Electric-Bikes">E-Bikes</a></th>
       <th><a href="https://github.com/TommyHawk97/BatteryLife/wiki/Laptops">Laptops</a></th>
       <th><a href="https://github.com/TommyHawk97/BatteryLife/wiki/Electric-Scooters">Electric Scooters</a></th>
-      <th><a href="https://github.com/TommyHawk97/BatteryLife/wiki/Battery-Balancer">Electric Scooters</a></th>
+      <th><a href="https://github.com/TommyHawk97/BatteryLife/wiki/Battery-Balancer">Battery Balancer</a></th>
     </tr>
   </thead>
  </table>
