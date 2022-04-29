@@ -1,3 +1,16 @@
+<table role="table">
+  <thead>
+    <tr>
+      <th><a href="https://github.com/TommyHawk97/BatteryLife/wiki">Home</a></th>
+      <th><a href="https://github.com/TommyHawk97/BatteryLife/wiki/Battery-Types">Battery Types</a></th>
+      <th><a href="https://github.com/TommyHawk97/BatteryLife/wiki/Electric-Bikes">E-Bikes</a></th>
+      <th><a href="https://github.com/TommyHawk97/BatteryLife/wiki/Laptops">Laptops</a></th>
+      <th><a href="https://github.com/TommyHawk97/BatteryLife/wiki/Electric-Scooters">Electric Scooters</a></th>
+      <th><a href="https://github.com/TommyHawk97/BatteryLife/wiki/Battery-Balancer">Battery Balancer</a></th>
+    </tr>
+  </thead>
+</table>
+
 # Battery Balancer (Battery Equalizer)
 
 A kind of electrical device which is designed to control the voltage of every single battery in the battery bank, to push the higher voltage to a lower voltage battery so that all the voltage difference between adjacent batteries become the same or similar, the device is attached to the battery pack and doesn’t change the circuit structure and performance of the primary battery bank.
