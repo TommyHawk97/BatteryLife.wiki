@@ -1,4 +1,4 @@
-# MAH (milli Ampere hour)
+# mAh (milli Ampere hour)
 
 One thousand of an Ampere hour, a unit of electrical charge and capacity. 
 
