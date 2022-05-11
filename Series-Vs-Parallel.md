@@ -18,5 +18,10 @@ With batteries wired in series, you can't get lower voltages without using a con
 
 ![](https://github.com/TommyHawk97/BatteryLife/blob/main/Series%20Vs%20Parallel/Wiring%20in%20Parallel.png)
 
+Connecting batteries wired in parallel to a system will increase the runtime of the system since the capacities of the batteries are added together. Also if one of the batteries dies or has a problem, the rest of the batteries can still give power.
+
+## Disadvantages of wiring in parallel
+
+One problem is the system voltage will be lower which gives a higher current draw, that means you will need thicker cables and there will be more voltage drop. Large power appliances and generation are harder to work and are less efficient when working at lower voltages.
 
 
