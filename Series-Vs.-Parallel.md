@@ -55,3 +55,9 @@ This diagram below shows a set of two batteries wired in series connected in par
 
 ![](https://github.com/TommyHawk97/BatteryLife/blob/6fd48f528d756f9c7868c3a1b05ddbd68df86069/Series%20Vs%20Parallel/Series%20and%20Parallel%20Configuration.png)
 
+## Charging Batteries in Series Vs. Parallel
+
+Firstly, you must make sure you have the correct voltage charger. Batteries connected in either series or parallel charge the same way, all you have to do is connect the positive charger cable to the positive terminal on the first battery, doesn't matter whether it is a part of a series battery bank or a parallel battery bank, then connect the negative charger cable to the negative terminal on the last battery. 
+
+You could use a multi-bank battery charger that may give faster charge times for both series and parallel battery banks but, refer to the manufacturer's recommendation for the best way to charge your batteries.
+
