@@ -53,4 +53,5 @@ You can't wire the same batteries in series and parallel, this would short the s
 
 This diagram below shows a set of two batteries wired in series connected in parallel to another set of two batteries wired in series, imagine each set as one battery and both sets must have the same voltage as each other. This setup will give 24V and 200AH.
 
+![](https://github.com/TommyHawk97/BatteryLife/blob/6fd48f528d756f9c7868c3a1b05ddbd68df86069/Series%20Vs%20Parallel/Series%20and%20Parallel%20Configuration.png)
 
