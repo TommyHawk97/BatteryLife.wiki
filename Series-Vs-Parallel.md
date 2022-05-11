@@ -4,7 +4,7 @@ Batteries wired in series have their voltages added up, while batteries wired in
 
 
 
-## Advantages of wiring in Series
+## Advantages of wiring in series
 
 ![](https://github.com/TommyHawk97/BatteryLife/blob/main/Series%20Vs%20Parallel/Wiring%20in%20Series.png)
 
