@@ -37,6 +37,20 @@ Connecting batteries wired in parallel to a system will increase the runtime of 
 
 ## Disadvantages of wiring in parallel
 
-One problem is the system voltage will be lower which gives a higher current draw, that means you will need thicker cables and there will be more voltage drop. Large power appliances and generation are harder to work and are less efficient when working at lower voltages.
+One problem is the system voltage will be lower which gives a higher current draw, that means you will need thicker cables and there will be more voltage drop. Large power appliances and generation are harder to work and are less efficient when working at lower voltages. Also keep in mind the more batteries you have in parallel, the longer it will take to charge the system.
+
+## How Many Batteries Can You Wire In Series?
+
+The limit depends on how many depends on the battery and manufacturer. So like Battle Born lets you have up to four lithium batteries to be wired in series in order to make a 48-volt system. So check with the manufacturer to make sure you don't go over the recommended limit.
+
+## How Many Batteries Can You Wire In Parallel?
+
+For this, there is no limit. But, you must make sure that there is a proper system fusing to stop accidental shorts since the current will get higher with larger parallel battery banks.
+
+## Can You Wire Batteries in Series and Parallel?
+
+You can't wire the same batteries in series and parallel, this would short the system however you can wire sets of batteries in series and parallel to make a larger battery bank at a higher voltage.
+
+This diagram below shows a set of two batteries wired in series connected in parallel to another set of two batteries wired in series, imagine each set as one battery and both sets must have the same voltage as each other. This setup will give 24V and 200AH.
 
 
