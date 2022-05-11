@@ -61,3 +61,10 @@ Firstly, you must make sure you have the correct voltage charger. Batteries conn
 
 You could use a multi-bank battery charger that may give faster charge times for both series and parallel battery banks but, refer to the manufacturer's recommendation for the best way to charge your batteries.
 
+## Do Batteries Last Longer In Series Or Parallel?
+
+Since series connections give a higher voltage, it is slightly more efficient which means that batteries wired in series can last longer than batteries wired in parallel. But, still batteries connected in either series or parallel will give about the same runtime. Because for example, if two 12-volt batteries with a 100Ah capacity are wired in series which will give 24V and 100Ah capacity are powering a 240-watt device then the amps will be 10 amps. The theoretical runtime of the series system is 100 Ah divided by ten amps, gives it ten hours. Even if the two batteries are connected in parallel giving 12-volts and 200Ah of capacity, the amps will be 20 but, the theoretical runtime of the parallel system will still be ten hours since 200 Ah divided by 20 amps is 10 hours.
+
+## Batteries in Series Vs. Parallel: Which Is For You?
+
+This depends on the needs of your device. For general boat and RV applications wiring batteries in parallel gives the simples wiring and common voltage but, for large applications that go over 3000 watts of power, then series connections would be better.
