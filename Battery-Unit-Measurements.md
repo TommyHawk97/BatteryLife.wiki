@@ -23,4 +23,4 @@ A unit of energy storage and amount.
 
 # Voltage
 
-An electromotive force or the electric potential energy difference between two points (often within the context of an electrical circuit) per unit of charge, expressed in volts (V). Voltage, along with current and resistance, describes the behaviour of electrons. The relationships are observed through the application of Ohms law and Kirchoff's circuit laws
+An electromotive force or the electric potential energy difference between two points (often within the context of an electrical circuit) per unit of charge, expressed in volts (V). Voltage, along with current and resistance, describes the behaviour of electrons. The relationships are observed through the application of Ohms law and Kirchoff's circuit laws.
