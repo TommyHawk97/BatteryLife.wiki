@@ -20,3 +20,7 @@ One thousand of an Ampere hour, a unit of electrical charge and capacity.
 # Watt hour (Wh)
 
 A unit of energy storage and amount.
+
+# Voltage
+
+An electromotive force or the electric potential energy difference between two points (often within the context of an electrical circuit) per unit of charge, expressed in volts (V). Voltage, 
