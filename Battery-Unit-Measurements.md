@@ -15,11 +15,15 @@
 
 # mAh (milli Ampere hour)
 
-One thousand of an Ampere hour, a unit of electrical charge and capacity. 
+One thousand of an Ampere hour, a unit of electrical charge and capacity. The more mAh the battery has, the longer its capacity and its life is. Also the higher number means that it can store more energy meaning it will have a longer battery life for a given usage.
 
-# Watt hour (Wh)
+With this unit of measurement, you can find out how long a device will last. For example, a battery that has a capacity of 3000mAh could power device that draws 100mA (milliamp) for 30 hours or a device drawing 200mA would last only 15 hours on the same capacity of 3000mAh.
 
-A unit of energy storage and amount.
+# Watt-hour (Wh)
+
+Measures how much power is given in a period of time, in this case 1 hour. One-watt hour (1Wh) is basically one watt flow for 60 minutes. Another example is five watt-hours (5Wh) is one watt of flow for 300 minutes.
+
+Formula for calculating watt-hours: Wh = W (Watts) x H (Hours)
 
 # Voltage
 
