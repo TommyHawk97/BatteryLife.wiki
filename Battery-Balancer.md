@@ -106,3 +106,12 @@ Don't leave the charger unattended when it's connected to the power supply. If i
 
 The charger needs to avoid falling into all of the above.
 
+# DC Voltage is 11-18V DC
+
+# Specifications of the battery
+
+Make sure you know the specs of the battery to be charged or discharged, so it can meet the needs of this charger. If the program is set up incorrectly, the battery and charger may be damaged. It can cause fire or an explosion due to overcharging.
+
+# Correct Voltage for Different Types of Batteries
+
+Make sure you choose the correct voltage for the different types of batteries since you could cause damage to the batteries. The wrong settings can cause the batteries to explode or catch fire.
