@@ -91,3 +91,18 @@ The wiring is varied on the battery equalizer model, check the guide of HA Serie
 
 The battery equalizer is fully packaged and has no adjustable electrical components and is maintenance-free.
 in general, the installation is very simple and there is basically no maintenance required.
+
+# Warning and Safety Notes
+
+## Safe Place to put the battery and the charger
+
+The surface should be heat-resistant, noninflammable and nonconductive surface. Don't put them on surfaces like car seats, carpet or similar.
+
+## Leaving the charger unattended
+
+Don't leave the charger unattended when it's connected to the power supply. If it malfunctions, stop the process.
+
+## Dust, damp, rain, heat, gravity, direct sunshine and vibration
+
+The charger needs to avoid falling into all of the above.
+
