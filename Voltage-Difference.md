@@ -14,8 +14,6 @@
   </thead>
  </table>
 
-# Voltage Difference
-
 For static voltage which is when the batteries are resting, the difference within the range can be within 0.05V and 0.1V for dynamic voltage which is when batteries are in use.
 
 Voltage difference between the cells is important for consistency. a smaller voltage difference will give better consistency of the cells and better discharge performance of the battery pack. If the voltage difference is too high, this could cause the battery pack to become insufficient and will gradually deteriorate as it goes through the amount of cycles.
