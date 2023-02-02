@@ -14,8 +14,6 @@
   </thead>
 </table>
 
-# Protection Circuit Module
-
 Since batteries of electronic devices and electric vehicles store high-density energy, we need protection devices that can manage safety functions while ensuring efficient and safe use of energy. So we invented the Protection Circuit Module (PCM).
 
 There are many dangerous situations that can happen with batteries. Like overcharging can cause overheating which can start a fire or an explosion. Over-discharging or overcurrent can undermine the performance of a battery or make it dysfunctional. A PCM is supposed to prevent these situations from happening, protecting you and the battery.
