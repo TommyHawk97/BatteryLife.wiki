@@ -20,6 +20,10 @@ There are many dangerous situations that can happen with batteries. Like overcha
 
 # Wiring Diagrams
 
-**Simplified Version**
+## Simplified Version
 
 ![](https://github.com/TommyHawk97/BatteryLife/blob/main/PCM/PCM%20Wiring%20Diagram%20Simplified.png)
+
+## Detailed Version
+
+![](https://github.com/TommyHawk97/BatteryLife/blob/main/PCM/PCM%20Wiring%20Diagram%20in%20Detail.png)
