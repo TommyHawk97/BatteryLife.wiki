@@ -10,6 +10,7 @@
       <th><a href="https://github.com/TommyHawk97/BatteryLife/wiki/Battery-Unit-Measurements">Battery Unit Measurements</a></th>
       <th><a href="https://github.com/TommyHawk97/BatteryLife/wiki/Series-Vs.-Parallel">Series Vs. Parallel</a></th>
       <th><a href="https://github.com/TommyHawk97/BatteryLife/wiki/Protection-Circuit-Module">Protection Circuit Module</a></th>
+      <th><a href="https://github.com/TommyHawk97/BatteryLife/wiki/Power-Supply-for-Increasing-Voltage">Power Supply for Increasing Voltage</a></th>
     </tr>
   </thead>
  </table>
