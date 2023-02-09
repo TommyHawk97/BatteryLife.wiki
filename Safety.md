@@ -22,4 +22,12 @@ If a metal fragment punctures a partition that keeps the components separate or 
 
 # How Lithium Batteries can Explode
 
-One possibility could be the battery has heated up to the point of thermal runaway, so the heat of the contents exerts pressure on the battery which can cause an explosion. 
+One possibility could be the battery has heated up to the point of thermal runaway, so the heat of the contents exerts pressure on the battery which can cause an explosion.
+
+# Lower Risk of Fire
+
+* Avoid storing lithium batteries in high temperatures like in hot vehicles, putting your laptop in your blanket or putting your phone in a warm pocket.
+
+* Avoid keeping items that have lithium-ion batteries together, especially on a plane, it's unavoidable because the batteries have to be in carry-on but sometimes you can keep some space between battery-containing items. Even though lithium-ion batteries close to each other does not increase the risk of a fire, an accident can cause the other batteries to catch fire and make the whole situation worse.
+
+* Avoid overcharging the batteries. The batteries do not suffer from the "memory effect" as bad as the other types of rechargeable batteries, which means they can be discharged and recharged many times nearly back to the original charge.
