@@ -1,0 +1,2 @@
+# Discovery
+It has been found out that you can use a power supply to increase a very low voltage battery to the voltage it is supposed to have like a battery rated at 36 volts (which really has 20 volts) can have its voltage gained again by a power supply.
