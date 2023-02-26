@@ -18,7 +18,7 @@
 
 # How Lithium Batteries can Catch Fire
 
-If a metal fragment punctures a partition that keeps the components separate or the battery is punctured, the lithium will react with water in the air generating high heat which can cause a fire. The partitions and the outer covering are thin and fragile which is why they can be punctured. So if the battery gets damaged, a short can occur and create a spark which can ignite the highly reactive lithium.
+If the battery gets a puncture.
 
 # How Lithium Batteries can Explode
 
