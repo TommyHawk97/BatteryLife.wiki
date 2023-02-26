@@ -18,7 +18,7 @@
 
 # How Lithium Batteries can Catch Fire
 
-If the battery gets a puncture, a short circuit can occur and the electrolyte inside the battery can leak out causing a chemical reaction, then the heat from this chemical reaction can cause a fire.
+If the battery gets a puncture, a short circuit can occur between the anode and the cathode making the battery heat up which is one way to cause the fire or the electrolyte inside the battery can leak out leading to a chemical reaction, then the heat from this chemical reaction can cause a fire.
 
 # How Lithium Batteries can Explode
 
